@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyVideoTube - Platform Video Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1><i class="fas fa-play" style="color: #FF0000;"></i> MyVideoTube</h1>
+        </div>
+        <div class="search-container">
+            <input type="text" id="main-search" placeholder="Cari video atau kategori...">
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="filter-container">
+            <button class="filter-btn active" data-category="all">Semua</button>
+            <button class="filter-btn" data-category="kartun">Kartun</button>
+            <button class="filter-btn" data-category="komedi">Komedi</button>
+            <button class="filter-btn" data-category="horor">Horor</button>
+            <button class="filter-btn" data-category="arabic">Arabic</button>
+            <button class="filter-btn" data-category="music">Music</button>
+        </div>
+
+        <div id="video-grid" class="video-grid"></div>
+    </div>
+
+    <div id="player-modal" class="modal hidden">
+        <div class="modal-backdrop" onclick="closePlayer()"></div>
+        <div class="modal-box">
+            <button class="close-btn" onclick="closePlayer()"><i class="fas fa-times"></i></button>
+            <div id="modal-content" class="modal-content-wrapper">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
